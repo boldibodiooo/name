@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>La Roue de fortune 🥖</title>
+</head>
+<body>
+<link rel="stylesheet" href="style.css">
+<div class="main-container">
+    <div class="side-panel">
+        <h2 id="txt-list-title">Participants</h2>
+        <ul id="listeNomsPresents" class="list-container"></ul>
+    </div>
+    <div class="left-column">
+        <div class="glass">
+            <h3 id="txt-add-title">Ajouter des noms</h3>
+            <input type="text" id="inputNom" placeholder="Nom...">
+            <button id="btn-add" onclick="ajouterNomManuel()">Ajouter</button>
+            <button id="btn-reset-list" class="reset-list" onclick="resetListeNoms()">Vider la liste</button>
+            <div id="compteur" class="count-info">0 noms</div>
+        </div>
+        <div class="glass">
+            <h1 id="txt-title">La Roue</h1>
+            <button id="btn-spin" onclick="tirageUnique()">Lancer la roue</button>
+            <div id="res">Prêt ?</div>
+        </div>
+        <div class="glass">
+            <h3 id="txt-config">Configuration</h3>
+            <select id="langue">
+                <option value="fr">Français</option>
+                <option value="en">English</option>
+                <option value="br">Brezhoneg</option>
+                <option value="jp">Japanese</option>
+                <option value="ru">Russia</option>
+                <option value="hy">Armenia</option>
+                <option value="el">Greek</option>
+                <option value="de">Deutsch</option>
+                <option value="sp">Spanish</option>
+            </select>
+        </div>
+    </div>
+    <div class="side-panel">
+        <h2 id="txt-hist-title">Historique</h2>
+        <ul id="listeHistorique" class="list-container"></ul>
+        <button id="btn-clear" class="secondary" onclick="viderHistorique()">Effacer l'historique</button>
+    </div>
+</div>
+<script>
+</script>
+<script src="roue.js"></script>
+</body>
+</body>
+</html>
